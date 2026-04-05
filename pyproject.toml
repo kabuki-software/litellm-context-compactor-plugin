@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "litellm-context-compactor-plugin"
+version = "0.1.0"
+description = "LiteLLM plugin for deterministic context compression using rule-based abbreviation"
+authors = [{name = "Kai Nakamura", email = "kai@mailmigrata.com"}]
+license = {text = "MIT"}
+readme = "README.md"
+requires-python = ">=3.8"
+dependencies = ["litellm>=1.0.0"]
+
+[project.urls]
+Homepage = "https://github.com/kabuki-software/litellm-context-compactor-plugin"
+Repository = "https://github.com/kabuki-software/litellm-context-compactor-plugin.git"
+Issues = "https://github.com/kabuki-software/litellm-context-compactor-plugin/issues"
+
+[project.optional-dependencies]
+dev = ["pytest", "black"]
