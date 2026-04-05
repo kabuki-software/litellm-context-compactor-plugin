@@ -1,0 +1,1 @@
+# litellm-context-compactor-plugin
